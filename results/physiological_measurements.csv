@@ -1,0 +1,9 @@
+dataset,model,HR_bpm_reported,R_amplitude_mV_reported,QRS_ms_reported,QTcF_ms_reported
+PTB-XL,Real data,74.4 ± 17.7,0.67 ± 0.37,114 ± 38,382 ± 81
+PTB-XL,SSSD-ECG,74.2 ± 14.2,0.56 ± 0.29,115 ± 40,407 ± 69
+PTB-XL,Pulse2Pulse,68.2 ± 14.6,0.57 ± 0.32,105 ± 25,329 ± 85
+PTB-XL,SALDM-ECG (Ours),73.2 ± 15.7,0.63 ± 0.33,111 ± 37,385 ± 74
+CPSC2018,Real data,81.1 ± 20.9,0.69 ± 0.46,113 ± 34,362 ± 90
+CPSC2018,SSSD-ECG,75.8 ± 16.1,0.50 ± 0.23,142 ± 39,426 ± 59
+CPSC2018,Pulse2Pulse,68.0 ± 17.3,0.41 ± 0.14,114 ± 17,266 ± 54
+CPSC2018,SALDM-ECG (Ours),81.7 ± 17.2,0.65 ± 0.29,110 ± 36,384 ± 83
